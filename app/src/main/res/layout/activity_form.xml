@@ -1,0 +1,184 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    tools:context=".FormActivity">
+
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingEnd="14dp"
+            android:text="←"
+            android:textColor="@color/jk_teks_header"
+            android:textSize="26sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                android:id="@+id/tvJudul"
+                style="@style/JkJudulHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Tambah Pesanan" />
+
+            <TextView
+                style="@style/JkSubHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Isi data pelanggan" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView style="@style/JkLabel" android:layout_marginTop="0dp" android:text="Nama pelanggan" />
+            <EditText
+                android:id="@+id/etNama"
+                style="@style/JkInput"
+                android:inputType="textCapWords|textPersonName" />
+
+            <TextView style="@style/JkLabel" android:text="No. HP" />
+            <EditText
+                android:id="@+id/etHp"
+                style="@style/JkInput"
+                android:inputType="phone" />
+
+            <TextView style="@style/JkLabel" android:text="Jenis jahitan" />
+            <EditText
+                android:id="@+id/etJenis"
+                style="@style/JkInput"
+                android:hint="Mis. kebaya, kemeja"
+                android:inputType="textCapSentences" />
+
+            <TextView style="@style/JkLabel" android:text="Ukuran (cm)" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etDada"
+                    style="@style/JkInput"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="Dada"
+                    android:inputType="numberDecimal" />
+
+                <EditText
+                    android:id="@+id/etPinggang"
+                    style="@style/JkInput"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:hint="Pinggang"
+                    android:inputType="numberDecimal" />
+
+                <EditText
+                    android:id="@+id/etPanjang"
+                    style="@style/JkInput"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:hint="P. baju"
+                    android:inputType="numberDecimal" />
+            </LinearLayout>
+
+            <TextView style="@style/JkLabel" android:text="Catatan" />
+            <EditText
+                android:id="@+id/etCatatan"
+                style="@style/JkInput"
+                android:inputType="textCapSentences|textMultiLine"
+                android:maxLength="200" />
+
+            <TextView style="@style/JkLabel" android:text="Harga / DP" />
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <EditText
+                    android:id="@+id/etHarga"
+                    style="@style/JkInput"
+                    android:layout_width="0dp"
+                    android:layout_weight="1"
+                    android:hint="Harga (Rp)"
+                    android:inputType="number"
+                    android:maxLength="9" />
+
+                <EditText
+                    android:id="@+id/etDp"
+                    style="@style/JkInput"
+                    android:layout_width="0dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1"
+                    android:hint="DP (Rp)"
+                    android:inputType="number"
+                    android:maxLength="9" />
+            </LinearLayout>
+
+            <TextView style="@style/JkLabel" android:text="Tanggal selesai" />
+            <TextView
+                android:id="@+id/tvTanggal"
+                style="@style/JkInput"
+                android:gravity="center_vertical"
+                android:text="Pilih tanggal"
+                android:textColor="#555555" />
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Sisa bayar"
+                    android:textColor="#000000"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/tvSisa"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Rp0"
+                    android:textColor="#000000"
+                    android:textSize="18sp"
+                    android:textStyle="bold" />
+            </LinearLayout>
+
+            <Button
+                android:id="@+id/btnSimpan"
+                style="@style/JkButton"
+                android:layout_marginTop="20dp"
+                android:text="Simpan pesanan" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

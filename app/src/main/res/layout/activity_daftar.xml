@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    tools:context=".DaftarActivity">
+
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header"
+        android:gravity="center_vertical"
+        android:orientation="horizontal"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/btnBack"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingEnd="14dp"
+            android:text="←"
+            android:textColor="@color/jk_teks_header"
+            android:textSize="26sp" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <TextView
+                style="@style/JkJudulHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Daftar Pelanggan" />
+
+            <TextView
+                style="@style/JkSubHeader"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Pakai No. HP yang dicatat penjahit" />
+        </LinearLayout>
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <TextView style="@style/JkLabel" android:layout_marginTop="0dp" android:text="Nama" />
+            <EditText
+                android:id="@+id/etNama"
+                style="@style/JkInput"
+                android:inputType="textCapWords|textPersonName" />
+
+            <TextView style="@style/JkLabel" android:text="No. HP" />
+            <EditText
+                android:id="@+id/etHp"
+                style="@style/JkInput"
+                android:inputType="phone" />
+
+            <TextView style="@style/JkLabel" android:text="Password (min. 6 karakter)" />
+            <EditText
+                android:id="@+id/etPass"
+                style="@style/JkInput"
+                android:inputType="textPassword" />
+
+            <TextView style="@style/JkLabel" android:text="Ulangi password" />
+            <EditText
+                android:id="@+id/etPass2"
+                style="@style/JkInput"
+                android:inputType="textPassword" />
+
+            <Button
+                android:id="@+id/btnDaftar"
+                style="@style/JkButton"
+                android:layout_marginTop="24dp"
+                android:text="Daftar" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

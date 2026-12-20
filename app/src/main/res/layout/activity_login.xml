@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    android:orientation="vertical"
+    tools:context=".LoginActivity">
+
+    <LinearLayout
+        android:id="@+id/header"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_header"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            style="@style/JkJudulHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="JahitKu" />
+
+        <TextView
+            style="@style/JkSubHeader"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Catatan pesanan jahit online" />
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="20dp">
+
+            <Button
+                android:id="@+id/btnLokal"
+                style="@style/JkButton"
+                android:text="Masuk Tanpa Server (Offline)" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:gravity="center"
+                android:text="Tanpa XAMPP / MySQL. Data tersimpan di HP ini saja."
+                android:textColor="#777777"
+                android:textSize="12sp" />
+
+            <Button
+                android:id="@+id/btnPenjahit"
+                style="@style/JkButton"
+                android:layout_marginTop="16dp"
+                android:text="Masuk sebagai Penjahit (Online)" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:gravity="center"
+                android:text="atau masuk sebagai pelanggan"
+                android:textColor="#777777"
+                android:textSize="13sp" />
+
+            <TextView style="@style/JkLabel" android:text="No. HP" />
+            <EditText
+                android:id="@+id/etUser"
+                style="@style/JkInput"
+                android:hint="08xxxxxxxxxx"
+                android:inputType="phone"
+                android:maxLines="1" />
+
+            <TextView style="@style/JkLabel" android:text="Password" />
+            <EditText
+                android:id="@+id/etPass"
+                style="@style/JkInput"
+                android:inputType="textPassword"
+                android:maxLines="1" />
+
+            <Button
+                android:id="@+id/btnMasuk"
+                style="@style/JkButton"
+                android:layout_marginTop="24dp"
+                android:text="Masuk" />
+
+            <TextView
+                android:id="@+id/tvDaftar"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="18dp"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Pelanggan baru? Daftar di sini"
+                android:textColor="@color/jk_biru"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/tvServer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center"
+                android:padding="8dp"
+                android:text="Atur alamat server"
+                android:textColor="#777777"
+                android:textSize="13sp" />
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>

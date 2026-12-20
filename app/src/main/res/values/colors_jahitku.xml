@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="jk_biru">#2268D0</color>
+    <color name="jk_header">#C2CEFF</color>
+    <color name="jk_teks_header">#5B73E8</color>
+    <color name="jk_kartu">#E0E0E0</color>
+    <color name="jk_merah">#E53935</color>
+    <color name="jk_oranye">#D35400</color>
+    <color name="jk_hijau">#3FA10A</color>
+    <color name="jk_abu">#9E9E9E</color>
+</resources>
